@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -103,6 +104,12 @@ export default {
 
   // Orders
   orders: {
+    submittedOrders: 'Submitted Orders',
+    noSubmitted: 'No restock orders have been submitted yet',
+    leadTime: 'Lead Time',
+    submittedDate: 'Submitted',
+    totalCost: 'Total Cost',
+    leadTimeDays: '{count} days',
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
@@ -126,6 +133,34 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restock orders for items with rising demand within a budget',
+    budget: 'Budget',
+    budgetHint: 'Adjust the budget to see recommended purchases',
+    orderTotal: 'Order Total',
+    remaining: 'Remaining',
+    maxLeadTime: 'Max Lead Time',
+    recommendations: 'Recommendations',
+    partial: 'Partial',
+    placeOrder: 'Place Order',
+    placing: 'Placing...',
+    success: 'Restock order {orderNumber} submitted.',
+    viewOrders: 'View orders',
+    empty: 'No items fit within the current budget.',
+    days: '{count} days',
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
     }
   },
 
@@ -200,6 +235,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: 'Submitted',
     delivered: 'Delivered',
     shipped: 'Shipped',
     processing: 'Processing',
